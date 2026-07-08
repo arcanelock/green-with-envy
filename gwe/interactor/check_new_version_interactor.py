@@ -16,7 +16,7 @@
 # along with gst.  If not, see <http://www.gnu.org/licenses/>.
 import json
 import logging
-from distutils.version import LooseVersion
+from packaging.version import parse
 from typing import Optional
 
 import requests
@@ -41,11 +41,10 @@ class CheckNewVersionInteractor:
         _LOG.debug("CheckNewVersionInteractor.execute()")
         return reactivex.defer(lambda _: reactivex.just(self._check_new_version()))
 
-    def _check_new_version(self) -> Optional[LooseVersion]:
+    def _check_new_version(self) -> Optional[str]:
         req = requests.get(self.URL_PATTERN.format(package=APP_ID))
-        version = LooseVersion("0")
+        version_str = "0"
         if req.status_code == requests.codes.ok:
             j = json.loads(req.text)
-            current_release_version = j.get('currentReleaseVersion', "0.0.0")
-            version = LooseVersion(current_release_version)
-        return version if version > LooseVersion(APP_VERSION) else None
+            version_str = j.get('currentReleaseVersion', "0.0.0")
+        return version_str if parse(version_str) > parse(APP_VERSION) else None
