@@ -43,7 +43,7 @@ EditOverclockProfileBuilder = NewType('EditOverclockProfileBuilder', Gtk.Builder
 HistoricalDataBuilder = NewType('HistoricalDataBuilder', Gtk.Builder)
 PreferencesBuilder = NewType('PreferencesBuilder', Gtk.Builder)
 
-_UI_RESOURCE_PATH = "/com/leinardi/gwe/ui/{}"
+_UI_RESOURCE_PATH = "/io/github/arcanelock/gwe/ui/{}"
 
 
 # pylint: disable=no-self-use

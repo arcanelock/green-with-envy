@@ -1,0 +1,51 @@
+{
+  "app-id": "io.github.arcanelock.gwe",
+  "command": "gwe",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "46",
+  "sdk": "org.gnome.Sdk",
+  "finish-args": [
+    "--share=ipc",
+    "--socket=x11",
+    "--device=dri",
+    "--share=network",
+    "--talk-name=org.kde.StatusNotifierWatcher",
+    "--talk-name=org.freedesktop.Flatpak"
+  ],
+  "cleanup": [
+    "*.la",
+    "*.a",
+    "/include",
+    "/lib/cmake",
+    "/lib/pkgconfig",
+    "/share/doc",
+    "/share/gir-1.0",
+    "/share/man",
+    "/share/vala"
+  ],
+  "modules": [
+    "shared-modules/libappindicator/libappindicator-gtk3-introspection-12.10.json",
+    "libdazzle.json",
+    "qhull.json",
+    "python3-pybind11.json",
+    "python3-meson-python.json",
+    "python3-numpy.json",
+    "python3-cppy.json",
+    "pypi-dependencies.json",
+    {
+      "name": "gwe",
+      "buildsystem": "meson",
+      "config-opts": [
+        "--buildtype=release"
+      ],
+      "sources": [
+        {
+          "type": "git",
+          "url": "https://github.com/arcanelock/green-with-envy.git",
+          "branch": "fork-setup",
+          "commit": "2a3837c5f80a987a57d172fe187c8e322d1e7281"
+        }
+      ]
+    }
+  ]
+}

@@ -18,8 +18,8 @@ from typing import Dict, Any
 
 APP_PACKAGE_NAME = "gwe"
 APP_NAME = "GWE"
-APP_ID = "com.leinardi.gwe"
-APP_VERSION = "0.15.9"
+APP_ID = "io.github.arcanelock.gwe"
+APP_VERSION = "0.15.10"
 APP_ICON_NAME = APP_ID
 APP_ICON_NAME_SYMBOLIC = APP_ID + "-symbolic"
 APP_DB_NAME = APP_PACKAGE_NAME + ".db"
@@ -31,9 +31,9 @@ APP_HISTORICAL_DATA_UI_NAME = "historical_data.glade"
 APP_PREFERENCES_UI_NAME = "preferences.glade"
 APP_DESKTOP_ENTRY_NAME = APP_PACKAGE_NAME + ".desktop"
 APP_DESCRIPTION = 'GUI to control cooling and overclock of nVidia cards'
-APP_SOURCE_URL = 'https://gitlab.com/leinardi/gwe'
-APP_AUTHOR = 'Roberto Leinardi'
-APP_AUTHOR_EMAIL = 'roberto@leinardi.com'
+APP_SOURCE_URL = 'https://github.com/arcanelock/green-with-envy'
+APP_AUTHOR = 'arcanelock'
+APP_AUTHOR_EMAIL = 'arcanelock@proton.me'
 
 GRAPH_COLOR_HEX = '#76B900'
 

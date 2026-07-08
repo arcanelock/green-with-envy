@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 
+APP_ID="io.github.arcanelock.gwe"
 
-flatpak uninstall com.leinardi.gwe -y
+flatpak uninstall "${APP_ID}" -y
 ./build.sh -fl -fb -fi
-flatpak run com.leinardi.gwe --debug
+flatpak run "${APP_ID}" --debug

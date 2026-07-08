@@ -1,0 +1,92 @@
+{
+    "name": "gzdoom",
+    "buildsystem": "cmake-ninja",
+    "config-opts": [
+        "-DCMAKE_BUILD_TYPE=RelWithDebInfo"
+    ],
+    "cleanup": [
+        "/lib/*.a",
+        "/lib/*.la",
+        "/lib/pkgconfig",
+        "/include"
+    ],
+    "sources": [
+        {
+            "type": "git",
+            "url": "https://github.com/zdoom/gzdoom.git",
+            "tag": "g4.12.2",
+            "commit": "71c40432e5e893c629a1c9c76a523a0ab22bd56a",
+            "x-checker-data": {
+                "type": "anitya",
+                "project-id": 17531,
+                "stable-only": true,
+                "tag-template": "g$version"
+            }
+        },
+        {
+            "type": "patch",
+            "path": "description.patch"
+        }
+    ],
+    "modules": [
+        "../linux-audio/libinstpatch.json",
+        "../linux-audio/fluidsynth2.json",
+        {
+            "name": "libsndfile",
+            "buildsystem": "autotools",
+            "sources": [
+                {
+                    "type": "archive",
+                    "url": "https://github.com/libsndfile/libsndfile/releases/download/1.2.2/libsndfile-1.2.2.tar.xz",
+                    "sha256": "3799ca9924d3125038880367bf1468e53a1b7e3686a934f098b7e1d286cdb80e",
+                    "x-checker-data": {
+                        "type": "anitya",
+                        "project-id": 13277,
+                        "stable-only": true,
+                        "url-template": "https://github.com/libsndfile/libsndfile/releases/download/$version/libsndfile-$version.tar.xz"
+                  }
+                }
+            ]
+        },
+        {
+            "name": "game-music-emu",
+            "buildsystem": "cmake-ninja",
+            "config-opts": [
+                "-DCMAKE_BUILD_TYPE=RelWithDebInfo"
+            ],
+            "sources": [
+                {
+                    "type": "archive",
+                    "url": "https://github.com/libgme/game-music-emu/archive/refs/tags/0.6.3.tar.gz",
+                    "sha256": "4c5a7614acaea44e5cb1423817d2889deb82674ddbc4e3e1291614304b86fca0",
+                    "x-checker-data": {
+                        "type": "anitya",
+                        "project-id": 866,
+                        "stable-only": true,
+                        "url-template": "https://github.com/libgme/game-music-emu/archive/refs/tags/$version.tar.gz"
+                  }
+                }
+            ]
+        },
+        {
+            "name": "zmusic",
+            "buildsystem": "cmake-ninja",
+            "config-opts": [
+                "-DCMAKE_BUILD_TYPE=RelWithDebInfo"
+            ],
+            "sources": [
+                {
+                    "type": "archive",
+                    "url": "https://github.com/zdoom/ZMusic/archive/1.1.13.tar.gz",
+                    "sha256": "564e210837b653013e01d67f04d0d906a9f0a923521e0c305463ec4f4a139ed4",
+                    "x-checker-data": {
+                        "type": "anitya",
+                        "project-id": 153600,
+                        "stable-only": true,
+                        "url-template": "https://github.com/zdoom/ZMusic/archive/$version.tar.gz"
+                  }
+                }
+            ]
+        }
+    ]
+}

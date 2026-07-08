@@ -1,6 +1,6 @@
 gnome = import('gnome')
 
-app_id = 'com.leinardi.gwe'
+app_id = 'io.github.arcanelock.gwe'
 
 desktop_conf = configuration_data()
 desktop_conf.set('bindir', join_paths(prefix, get_option('bindir')))
@@ -70,8 +70,8 @@ if false
   icon_targets = []
   foreach size: sizes
     icon_targets += custom_target('symbolic-icon-' + size,
-      input: 'icons/com.leinardi.gwe-symbolic.svg',
-      output: 'icons/com.leinardi.gwe-symbolic.png',
+      input: 'icons/io.github.arcanelock.gwe-symbolic.svg',
+      output: 'icons/io.github.arcanelock.gwe-symbolic.png',
       command: [gtk_encode_symbolic, '--output=' + meson.current_build_dir(), '@INPUT@', size]
     )
   endforeach
@@ -80,7 +80,7 @@ endif
 icondir = join_paths(get_option('datadir'), 'icons')
 install_subdir('icons/hicolor', install_dir: icondir)
 
-install_data('icons/com.leinardi.gwe-symbolic.svg',
+install_data('icons/io.github.arcanelock.gwe-symbolic.svg',
   install_dir: join_paths(icondir, 'hicolor/symbolic/apps')
 )
 
@@ -94,7 +94,7 @@ EXTENSION_DIR = join_paths(get_option('prefix'), get_option('libdir'), meson.pro
 bindir = join_paths(get_option('prefix'), get_option('bindir'))
 
 glade_conf = configuration_data()
-glade_conf.set('PACKAGE_URL', 'https://gitlab.com/leinardi/gwe')
+glade_conf.set('PACKAGE_URL', 'https://github.com/arcanelock/green-with-envy')
 glade_conf.set('DATA_DIR', DATA_DIR)
 glade_conf.set('EXTENSION_DIR', EXTENSION_DIR)
 glade_conf.set('LOCALE_DIR', join_paths(get_option('prefix'), get_option('datadir'), 'locale'))

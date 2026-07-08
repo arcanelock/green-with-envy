@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=GreenWithEnvy
+Comment=Provides information, controls the fans and overclocks your NVIDIA video card
+Exec=@bindir@/gwe %U
+Icon=io.github.arcanelock.gwe
+Terminal=false
+Type=Application
+StartupNotify=true
+MimeType=
+Categories=Utility;GTK;GNOME;
+Keywords=GWE;nvidia;overclock;
