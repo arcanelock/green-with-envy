@@ -15,11 +15,13 @@
         </p>
     </description>
     <launchable type="desktop-id">io.github.arcanelock.gwe.desktop</launchable>
+    <!--
     <screenshots>
         <screenshot type="default">
             <image>https://github.com/arcanelock/green-with-envy/raw/release/art/screenshot-1.png</image>
         </screenshot>
     </screenshots>
+    -->
     <categories>
         <category>Utility</category>
     </categories>
