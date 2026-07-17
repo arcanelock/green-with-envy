@@ -29,6 +29,14 @@
     <url type="bugtracker">https://github.com/arcanelock/green-with-envy/issues</url>
     <update_contact>arcanelock@proton.me</update_contact>
     <releases>
+        <release date="2026-07-17" version="0.16.0">
+            <description>
+                <ul>
+                    <li>Replaced deprecated distutils for python 3.12+</li>
+                    <li>Rebranded app identifiers for new fork, decoupling from flathub (for now!)</li>
+                </ul>
+            </description>
+        </release>
         <release date="2024-05-29" version="0.15.9">
             <description>
                 <ul>

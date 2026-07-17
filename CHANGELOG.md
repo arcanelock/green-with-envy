@@ -1,3 +1,10 @@
+Version 0.16.0
+==============
+Released: 2026-07-17
+
+ * Replaced deprecated distutils for python 3.12+
+ * Rebranded app identifiers for new fork, decoupling from flathub (for now!)
+
 Version 0.15.9
 ==============
 Released: 2024-05-29
