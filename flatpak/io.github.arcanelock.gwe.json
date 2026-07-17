@@ -42,8 +42,8 @@
         {
           "type": "git",
           "url": "https://github.com/arcanelock/green-with-envy.git",
-          "branch": "fork-setup",
-          "commit": "2a3837c5f80a987a57d172fe187c8e322d1e7281"
+          "tag": "0.16.0",
+          "commit": "5532c706deaab117244cdbab4bc280c4c1ddd93f"
         }
       ]
     }
